@@ -1,0 +1,54 @@
+{
+  "scope": "Frontend redesign; preserve external backend per user request",
+  "capabilities": [
+    {
+      "capability": "Frontend routes",
+      "source": "GitHub source",
+      "outcome": "preserve",
+      "status": "audited",
+      "next_action": "Import and redesign all existing routes"
+    },
+    {
+      "capability": "Real listings",
+      "source": "Hosted rental API",
+      "outcome": "preserve",
+      "status": "reachable",
+      "next_action": "Verify reads in preview"
+    },
+    {
+      "capability": "Authentication and private records",
+      "source": "Existing auth provider",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Existing connection settings needed to verify signed-in flows"
+    },
+    {
+      "capability": "Payments, agreements and handover",
+      "source": "Hosted API",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Retain integrations and verify when signed in"
+    },
+    {
+      "capability": "Uploaded file bytes",
+      "source": "Existing source assets and remote listing photos",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Retain references and upload bundled media"
+    },
+    {
+      "capability": "Database schema and records",
+      "source": "External backend, outside supplied repository",
+      "outcome": "preserve",
+      "status": "out of scope",
+      "next_action": "Frontend-only request: no database changes"
+    },
+    {
+      "capability": "Callbacks, webhooks, schedules and cutover",
+      "source": "External backend",
+      "outcome": "preserve",
+      "status": "out of scope",
+      "next_action": "No external service or URL changes requested"
+    }
+  ]
+}
